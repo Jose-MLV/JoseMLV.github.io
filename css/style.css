@@ -1,0 +1,91 @@
+body{
+	background-color: #f4f4f4;/*Color de fondo gris*/
+	color: #555;/*Color de texto similar al gris*/
+	font-family: Arial, Helvetica, sans-serif;/*Tipo de familina tipográfica de fuente*/
+	font-size: 16px;/*Tamaño de fuente 16 pixeles*/
+	line-height: 1.6em;/*Define la altura de la linea*/
+	margin: 0;/*Define el margen exterior en 0*/	
+}
+
+.container{
+	width: 80%;/*Define el ancho del contenedor(div)*/
+	margin: auto;/*Define el mismo margen a todos los lados*/
+	overflow: hidden;
+}
+
+#main-header{
+	background-color: coral;/*Define el color de fondo*/
+	color: #fff;/*Define el colo de texto en blanco*/
+}
+
+#navbar{
+	background-color: #333;
+	color: #fff;
+}
+
+#navbar ul{
+	padding: 0; /*Borra el relleno y las viñetas predeterminadas*/
+	list-style: none;
+}
+
+#navbar li{
+	display: inline;
+}
+
+#navbar a{
+	color: #fff;/*Define el colo de texto en blanco*/
+	text-decoration: none;/*Quita cualquier tipo de decoracion como subrayado*/
+	font-size: 18px;/*Define el tamaño de letra*/
+	padding-right: 15px;/*Define el relleno a la derecha en 15 pixeles para que no estén tan juntas*/
+}
+
+#showcase{/*Área de presentación*/
+	background-image: url('../images/showcase.jpg');
+	background-position: center right;
+	min-height: 300px;/*Hace que al reducir el tamaño de la ventana las letras no se escapen del área y se adapte */
+	margin-bottom: 30px;
+	text-align: center;
+}
+
+#showcase h1{
+	color: #fff;
+	font-size: 50px;
+	line-height: 1.6em;/*Define la altura de la linea*/
+	padding-top: 30px;
+}
+
+#main{
+	float: left;
+	width: 70%;
+	padding: 0 30px;
+	box-sizing: border-box;/*Define el tamñao de caja para que incluya el relleno y más*/
+}
+
+#sidebar{
+	float: right;
+	width: 30%;
+	background: #333;
+	color: #fff;/*Define el colo de texto en blanco*/
+	padding: 10px;
+	box-sizing: border-box;/*Define el tamñao de caja para que incluya el relleno y más*/
+}
+
+#main-footer{
+	background: #333;
+	color: #fff;
+	text-align: center;
+	padding: 20px;
+	margin-top: 40px;
+}
+
+@media(max-width:600px){/*Esto hace que el main y el sidebar se superpongan(una debajo de otra) al achicar la ventana del navegador*/
+	#main{
+		width: 100%;
+		float: none;
+	}
+
+	#sidebar{
+		width: 100%;
+		float: none;
+	}
+}
